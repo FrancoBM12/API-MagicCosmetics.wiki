@@ -1,0 +1,31 @@
+### Basic
+`/cosmetics reload` (magicosmetics.reload) - Reload plugin settings.
+
+`/cosmetics add <player> <id>` (magicosmetics.cosmetics) - Reload plugin settings.
+### Menus
+`/cosmetics open <menu-id>` (magicosmetics.menus) - Open a custom cosmetics gui.\
+It only requires the permission to preview the command in the auto complete
+### Tokens (trade of cosmetics)
+`/cosmetics token give <player> <id>` (magicosmetics.tokens) - It gives you a token to be able to exchange for a cosmetic and viceversa.\
+**token menu:**\
+`/cosmetics open token` - Open the menu to exchange a token for cosmetics.
+### Zones (Wardrobe System)
+permission for all commands: **`magicosmetics.zones`**
+
+`/cosmetics zones add <id>` - Create a new zone
+
+`/cosmetics zones setNPC <id>` - sets where the NPC of the player entering the zone appears.
+
+`/cosmetics zones setBalloon <id>` - set where the NPC's balloon appears.
+
+`/cosmetics zones setEnter <id>` - set where the player is sent when entering the zone
+
+`/cosmetics zones setExit <id>` - sets where the player will be sent when trying to leave the zone
+
+`/cosmetics zones giveCorns <id>` - gives you an item to modify the points in which the zone will be found (similar to WorldEdit & WorldGuard)
+
+`/cosmetics zones enable <id>` - activate the zone to make it work without problems!
+
+`/cosmetics zones disable <id>` - deactivate the zone, it means that even if you walk through the zone it will not do anything.
+
+`/cosmetics zones save <id>` - save the zone, after performing the above commands you can now use this command!
