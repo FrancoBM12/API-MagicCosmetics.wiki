@@ -1,0 +1,177 @@
+### Colors in text
+both traditional color `&1` and hex color `#3341FF` works
+# Cosmetics
+**Cosmetics types**: `HAT`, `BAG`, `WALKING_STICK`, `BALLOON`
+```yaml
+cosmetics:
+  test_balloon: #this will be the id of the cosmetic
+    item:
+      display: '&btest balloon' #name that the cosmetic item will have
+      material: LEATHER_HORSE_ARMOR #cosmetic material if you use ItemsAdder you can delete this path
+      item-adder: balloon #if you use the ItemsAdder plugin you can just put the name of your item here and it will suffice
+      lore: #lore of the item if you don't want it to have a lore you can delete the path
+      - ''
+      - '&cfirst'
+      - ''
+      unbreakable: true #select if the item will be unbreakable!
+      glow: true #selects whether the item will have a glow effect.
+      hide-attributes: true #select if the item will hide the attributes.
+      modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder plugin it will skip this.
+    colored: false #select if the cosmetic will be colorable
+    type: BALLOON #select the type of cosmetic
+    #only for balloons:
+    space: 1 #here you can increase/decrease the height of the balloon
+    rotation:
+      enabled: false #select whether this globe will be able to rotate.
+      type: RIGHT #RIGHT, UP, ALL(it's a crazy rotation.)
+```
+# Menus
+In the menus.yml file there are 3 sections, colors, items and menus each one we will see in this section.
+## Sections
+### Colors
+[Primary Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)<br>
+[Hex Colors](https://htmlcolorcodes.com/)
+```yaml
+colors:
+  test_color:
+    primary-color: RED #The primary colors can be found up if you want a hex color you can use that too!
+    secondary-colors: #colors are in hexadecimal format you can add as many as you want.
+    - '#BD504A'
+    - '#9D342E'
+    - '#802824'
+    slot: 3 #slot where the primary color item will be.
+```
+### Items
+these created items only work for menus (in case you want to create a custom menu)
+```yaml
+items: #the format is the same as that of cosmetics.
+  test-item:
+    item:
+      display: '&ctest item'
+      material: DIAMOND_SWORD
+      item-adder: cola
+      lore:
+      - ''
+      amount: 1
+      glow: true
+      modeldata: 8009
+```
+Attention the items that end in "-template" are necessary for the plugin to work without problems so do not delete those items ever!<br>
+Now, here I will show you some extras of the template items of the cosmetics:<br>
+
+`In these templates you will have some variables that will be useful to identify them.`<br>
+%name% -> gets the name of the cosmetic.<br>
+%available% -> gets the message depending on whether or not it is available (messages are located in messages.yml)<br>
+%type% -> get a message with the type of cosmetic (messages are in messages.yml)
+```yaml
+  #this example only works with the following items hat-template, bag-template, wstick-template & balloon-template
+  balloon-template:
+    item:
+      display: '%name%'
+      material: PLAYER_HEAD #the material does not matter, it is replaced by the material of the cosmetic.
+      lore-available: #will show this lore if you have the cosmetic.
+      - '&6type: &7%type%'
+      - '&available: %available%'
+      lore-unavailable: #will show this lore if you don't have the cosmetic.
+      - '&cYou do not have this cosmetic available!'
+      - '&9See https://test.com'
+      amount: 1
+      glow: true
+      modeldata: 10000
+```
+### Menus
+attention do not delete the inventories that come by default otherwise the plugin will not work!<br>
+**Action Types**: `OPEN_MENU`, `CLOSE_MENU`, `PLAYER_COMMAND`, `CONSOLE_COMMAND`<br>
+```yaml
+#OPEN_MENU
+action:
+  type: OPEN_MENU
+  menu: <menu-id>
+#CLOSE_MENU
+action:
+  type: CLOSE_MENU
+  menu: skipping
+#PLAYER_COMMAND
+action:
+  type: PLAYER_COMMAND
+  commands:
+    - 'tp RandomPlayer'
+#CONSOLE_COMMAND
+action:
+  type: CONSOLE_COMMAND
+  commands:
+    - 'tp player RandomPlayer'
+```
+```yaml
+  #this example only works with menus: hat, bag, wstick & balloon
+  balloon: #the menu id
+    title: '&f솯' #the title supports both its own custom fonts and those of ItemsAdder
+    size: 6 #the size of the gui minimum 1 and maximum 6
+    type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN
+    start-slot: 19 #the slot where the list of cosmetics will start.
+    end-slot: 43 #the slot where the list of cosmetics will end.
+    pages-slot: 49 #the slot in which the pages item will be displayed set to -1 if you want to remove it from the gui.
+    back-button-slot: 46 #slot where the back button will be displayed set to -1 if you want to remove it from the gui.
+    next-button-slot: 52 #slot where the next button will be displayed set to -1 if you want to remove it from the gui.
+    unavailable-slots: '0,1' #slots you want to skip within the start-slot and end-slot path
+    #in the colored and token menu there will be these two extra paths they are self explanatory.
+    #
+    preview-slot: 10
+    result-slot: 16
+    #
+
+    1: #id that can be called in any way only serves to add a new item with its respective action.
+      slot: 1 
+      item: hat_menu #here goes the id of the item inside the path "items"
+      action:
+        type: OPEN_MENU
+        menu: hat
+    2:
+      slot: 3
+      item: bag_menu
+      action:
+        type: OPEN_MENU
+        menu: bag
+      sound: test_sound #here you can put a sound with the id of the sounds.yml file
+    3:
+      slot: 5
+      item: wstick_menu
+      action:
+        type: OPEN_MENU
+        menu: wstick
+    4:
+      slot: 7
+      item: balloon_menu
+      action:
+        type: OPEN_MENU
+        menu: balloon
+```
+If you want to create more customizable menus use the FREE type.
+# Sounds
+There's not much to explain in sounds.yml you can create as many sounds as you want, just don't delete the default sounds or you won't cause problems in the plugin!
+the sounds support those of [bukkit](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) like those of mc himself and resources pack
+```yaml
+sounds:
+  test_sound: #sound id
+    type: BLOCK_GLASS_HIT #an example of sound with the itemsAdder plugin -> itemsadder:ambient.angelic
+    yaw: 1.0
+    pitch: 0.5
+```
+# Tokens
+```yaml
+tokens:
+  test_token: #token id
+    item: #the format is similar to that of cosmetics.
+      display: '&btest token'
+      material: LEATHER_HORSE_ARMOR
+      item-adder: token
+      lore:
+      - ''
+      - '&cFirst lore'
+      - ''
+      unbreakable: true
+      glow: true
+      hide-attributes: true
+      modeldata: 6124
+    cosmetic: hat1 #the cosmetic you will get for redeeming this token.
+```
