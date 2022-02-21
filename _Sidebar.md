@@ -5,4 +5,5 @@
 
 ***
 **Feature Info**\
-[Commands & Permissions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Commands-&-Permissions)
+[Commands & Permissions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Commands-&-Permissions)\
+[Configuration Files](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Configuration-Files#sections)
