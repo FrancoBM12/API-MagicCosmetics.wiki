@@ -20,6 +20,7 @@ cosmetics:
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
     #only for balloons:
+    model: custom-model #The model id of the Model Engine plugin. Attention: This will only be seen while you have the balloon equipped, that is, it will not replace the item nor will it be seen in the gui!
     space: 1 #here you can increase/decrease the height of the balloon
     rotation:
       enabled: false #select whether this globe will be able to rotate.
