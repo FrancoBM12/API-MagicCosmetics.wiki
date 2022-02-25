@@ -1,7 +1,7 @@
 # Cosmetics
 there are currently 4 types of cosmetics
 * `HAT`
-* `WAITING_STICK`
+* `WALKING_STICK`
 * `BAG`
 * `BALLOON`
 # Tokens
