@@ -8,7 +8,9 @@ cosmetics:
     item:
       display: '&btest balloon' #name that the cosmetic item will have
       material: LEATHER_HORSE_ARMOR #cosmetic material if you use ItemsAdder you can delete this path
-      item-adder: balloon #if you use the ItemsAdder plugin you can just put the name of your item here and it will suffice
+      #if you use the ItemsAdder or Oraxen plugin you can just put the name of your item here and it will suffice
+      item-adder: balloon #optional
+      oraxen: balloon #optional
       lore: #lore of the item if you don't want it to have a lore you can delete the path
       - ''
       - '&cfirst'
@@ -16,7 +18,7 @@ cosmetics:
       unbreakable: true #select if the item will be unbreakable!
       glow: true #selects whether the item will have a glow effect.
       hide-attributes: true #select if the item will hide the attributes.
-      modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder plugin it will skip this.
+      modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
     #only for balloons:
@@ -50,7 +52,8 @@ items: #the format is the same as that of cosmetics.
     item:
       display: '&ctest item'
       material: DIAMOND_SWORD
-      item-adder: cola
+      item-adder: cola #optional
+      oraxen: cola #optional
       lore:
       - ''
       amount: 1
@@ -106,7 +109,7 @@ action:
 ```yaml
   #this example only works with menus: hat, bag, wstick & balloon
   balloon: #the menu id
-    title: '&f솯' #the title supports both its own custom fonts and those of ItemsAdder
+    title: '&f솯' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
     size: 6 #the size of the gui minimum 1 and maximum 6
     type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN
     start-slot: 19 #the slot where the list of cosmetics will start.
