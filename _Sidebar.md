@@ -7,4 +7,5 @@
 **Feature Info**\
 [Commands & Permissions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Commands-&-Permissions)\
 [Configuration Files](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Configuration-Files#sections)\
-[Features and Functions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions)
+[Features and Functions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions)\
+[PlacerholderAPI](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/PlaceholderAPI)
