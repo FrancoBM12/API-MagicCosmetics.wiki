@@ -1,7 +1,12 @@
 ### Basic
 `/cosmetics reload` (magicosmetics.reload) - Reload plugin settings.
 
-`/cosmetics add <player> <id>` (magicosmetics.cosmetics) - Reload plugin settings.
+`/cosmetics add <player> <id>` (magicosmetics.cosmetics) - adds a cosmetic to the player.
+
+`/cosmetics remove <player> <id>` (magicosmetics.cosmetics) - removes a cosmetic from the player.
+
+`/cosmetics hide` (magicosmetics.hide) - to hide self backpack (other player still can see!).
+
 ### Menus
 `/cosmetics open <menu-id>` (magicosmetics.menus) - Open a custom cosmetics gui.\
 It only requires the permission to preview the command in the auto complete
