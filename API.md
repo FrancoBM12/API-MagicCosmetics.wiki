@@ -1,0 +1,16 @@
+the types of cosmetics can be found [here](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions#cosmetics)
+## Methods
+```java
+MagicAPI.hasCosmetic(Player player, String cosmeticId) //returns true or false depending on whether the player has the cosmetic unlocked!
+MagicAPI.hasEquipCosmetic(Player player, CosmeticType cosmeticType) //returns true or false depending on whether the player has the type of cosmetic equipped!
+MagicAPI.EquipCosmetic(Player player, String cosmeticId) //equip the cosmetic to a player (player must have the cosmetic unlocked).
+MagicAPI.UnEquipCosmetic(Player player, CosmeticType cosmeticType) //unequips the type of cosmetic given to the player!
+```
+## Custom Events
+```java
+CosmeticChangeEquipEvent //Called when a player changes their cosmetic
+CosmeticEquipEvent //Called when player equip a cosmetic
+CosmeticUnequipEvent //Called when player unequip a cosmetic
+ZoneEnterEvent //Called when a player enters the zone (wardrobe system)
+ZoneExitEvent //Called when a player leaves the zone (wardrobe system)
+```
