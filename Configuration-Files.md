@@ -27,7 +27,6 @@ cosmetics:
       colorable-parts: #this is optional if you want all parts of the model to be painted remove this path
         - 'partid1'
         - 'partid2'
-    model: custom-model
     space: 1 #here you can increase/decrease the height of the balloon
     rotation:
       enabled: false #select whether this globe will be able to rotate.
