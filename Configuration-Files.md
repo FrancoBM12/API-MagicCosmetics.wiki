@@ -21,6 +21,8 @@ cosmetics:
       modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
+    #only for backpacks:
+    space: 1 #if the player's yaw exceeds this number the backpack disappears and if not it will not be visible again (only affects the client and not others) If you don't want the backpack to disappear when its yaw changes, delete this path or leave it at 0.
     #only for balloons:
     meg: #The model id of the Model Engine plugin. Attention: This will only be seen while you have the balloon equipped, that is, it will not replace the item nor will it be seen in the gui!
       model: custom-model
