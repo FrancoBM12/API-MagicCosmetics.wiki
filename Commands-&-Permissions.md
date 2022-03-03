@@ -7,6 +7,8 @@
 
 `/cosmetics hide` (magicosmetics.hide) - to hide self backpack (other player still can see!).
 
+`/cosmetics unequip <id>` (does not require permissions) - unequip the player with the cosmetic without using the gui.
+
 ### Menus
 `/cosmetics open <menu-id>` (magicosmetics.menus) - Open a custom cosmetics gui.\
 It only requires the permission to preview the command in the auto complete
