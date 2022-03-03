@@ -109,6 +109,13 @@ action:
   type: CONSOLE_COMMAND
   commands:
     - 'tp player RandomPlayer'
+#Now you can use multiple actions!
+action:
+  types:
+    - CONSOLE_COMMAND
+    - CLOSE_MENU
+  commands:
+    - 'tp player RandomPlayer'
 ```
 ```yaml
   #this example only works with menus: hat, bag, wstick & balloon
@@ -141,6 +148,7 @@ action:
         type: OPEN_MENU
         menu: bag
       sound: test_sound #here you can put a sound with the id of the sounds.yml file
+      permission: 'custom.permission' #this permission will be the one needed to click on the corresponding slot!
     3:
       slot: 5
       item: wstick_menu
