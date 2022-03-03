@@ -6,7 +6,7 @@
 ***
 **Feature Info**\
 [Commands & Permissions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Commands-&-Permissions)\
-[Configuration Files](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Configuration-Files#sections)\
+[Configuration Files](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Configuration-Files)\
 [Features and Functions](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions)\
 [PlacerholderAPI](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/PlaceholderAPI)\
 [Create Zone (Wardrobe System)](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Create-Zone-(Wardrobe-System))\
