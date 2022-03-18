@@ -181,6 +181,7 @@ tokens:
   test_token: #token id
     item: #the format is similar to that of cosmetics.
       display: '&btest token'
+      amount: 1 #new in 1.5.2
       material: LEATHER_HORSE_ARMOR
       item-adder: token
       lore:
