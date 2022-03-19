@@ -5,6 +5,8 @@ MagicAPI.hasCosmetic(Player player, String cosmeticId) //returns true or false d
 MagicAPI.hasEquipCosmetic(Player player, CosmeticType cosmeticType) //returns true or false depending on whether the player has the type of cosmetic equipped!
 MagicAPI.EquipCosmetic(Player player, String cosmeticId) //equip the cosmetic to a player (player must have the cosmetic unlocked).
 MagicAPI.UnEquipCosmetic(Player player, CosmeticType cosmeticType) //unequips the type of cosmetic given to the player!
+MagicAPI.getCosmeticItem(String id) //returns the cosmetic item.
+MagicAPI.getEquipped(String playerName, String type) //returns the item of the specified equipped cosmetic.
 ```
 ## Custom Events
 ```java
