@@ -39,11 +39,27 @@ In the menus.yml file there are 3 sections, colors, items and menus each one we 
 ## Sections
 ### Colors
 [Primary Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html)<br>
-[Hex Colors](https://htmlcolorcodes.com/)
+[Hex Colors](https://htmlcolorcodes.com/)<br>
+the rows are represented in this way.<br>
+![image](https://user-images.githubusercontent.com/36641683/159138223-37d34044-6c75-436b-9f01-1ef6c8daa281.png)
 ```yaml
 colors:
+#Don't touch this if you don't know how to use it.
+  rows:
+    3:
+      character: '' #this represents the spacing for the frame to fit properly.
+      selected: '쌍,쌍,쌍,쌍,     쌍,          쌍,              쌍' #this represents the frames of the secondary colors in this row.
+    4:
+      character: '' #this represents the spacing for the frame to fit properly.
+      selected: '쌍,쌍,쌍,쌍,쌍,     쌍,          쌍' #this represents the frames of the secondary colors in this row.
+    5:
+      character: '' #this represents the spacing for the frame to fit properly.
+      selected: '쌍,쌍,쌍,쌍,쌍,쌍,     쌍' #this represents the frames of the secondary colors in this row.
+#Don't touch this if you don't know how to use it.
   test_color:
     primary-color: RED #The primary colors can be found up if you want a hex color you can use that too!
+    select: '쌉' #the frame of this color.
+    with-row: true #this means that if you want to join the spacing of the path row with the frame of this color, it will calculate automatically depending on which slot it is in.
     secondary-colors: #colors are in hexadecimal format you can add as many as you want.
     - '#BD504A'
     - '#9D342E'
@@ -122,12 +138,12 @@ action:
 ```yaml
   #this example only works with menus: hat, bag, wstick & balloon
   balloon: #the menu id
-    title: '&f솯' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
+    title: '&f쌃' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
     size: 6 #the size of the gui minimum 1 and maximum 6
     type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN
     start-slot: 19 #the slot where the list of cosmetics will start.
     end-slot: 43 #the slot where the list of cosmetics will end.
-    pages-slot: 49 #the slot in which the pages item will be displayed set to -1 if you want to remove it from the gui.
+    pages-slot: -1 #the slot in which the pages item will be displayed set to -1 if you want to remove it from the gui.
     back-button-slot: 46 #slot where the back button will be displayed set to -1 if you want to remove it from the gui.
     next-button-slot: 52 #slot where the next button will be displayed set to -1 if you want to remove it from the gui.
     unavailable-slots: '0,1' #slots you want to skip within the start-slot and end-slot path
