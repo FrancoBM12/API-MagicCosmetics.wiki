@@ -1,7 +1,10 @@
+## player commands
 ### Basic
 `/cosmetics reload` (magicosmetics.reload) - Reload plugin settings.
 
 `/cosmetics add <player> <id>` (magicosmetics.cosmetics) - adds a cosmetic to the player.
+
+`/cosmetics addAll <player>` (magicosmetics.cosmetics) - adds all server cosmetics to the player.
 
 `/cosmetics remove <player> <id>` (magicosmetics.cosmetics) - removes a cosmetic from the player.
 
@@ -36,3 +39,20 @@ permission for all commands: **`magicosmetics.zones`**
 `/cosmetics zones disable <id>` - deactivate the zone, it means that even if you walk through the zone it will not do anything.
 
 `/cosmetics zones save <id>` - save the zone, after performing the above commands you can now use this command!
+
+## console commands
+
+### Basic
+`/cosmetics reload` - Reload plugin settings.
+
+`/cosmetics add <player> <id>` - adds a cosmetic to the player.
+
+`/cosmetics addAll <player>` - adds all server cosmetics to the player.
+
+`/cosmetics remove <player> <id>` - removes a cosmetic from the player.
+
+### Menus
+`/cosmetics open <menu-id> <player>` - opens a menu for the player.
+
+### Tokens (trade of cosmetics)
+`/cosmetics token give <player> <id>` - It gives you a token to be able to exchange for a cosmetic and viceversa.\
