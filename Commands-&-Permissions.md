@@ -4,7 +4,7 @@
 
 `/cosmetics add <player> <id>` (magicosmetics.cosmetics) - adds a cosmetic to the player.
 
-`/cosmetics addAll <player>` (magicosmetics.cosmetics) - adds all server cosmetics to the player.
+`/cosmetics addAll <player>` (magicosmetics.cosmetics) - adds all server cosmetics to the player. (NEW!!)
 
 `/cosmetics remove <player> <id>` (magicosmetics.cosmetics) - removes a cosmetic from the player.
 
@@ -47,7 +47,7 @@ permission for all commands: **`magicosmetics.zones`**
 
 `/cosmetics add <player> <id>` - adds a cosmetic to the player.
 
-`/cosmetics addAll <player>` - adds all server cosmetics to the player.
+`/cosmetics addAll <player>` - adds all server cosmetics to the player. (NEW!!)
 
 `/cosmetics remove <player> <id>` - removes a cosmetic from the player.
 
