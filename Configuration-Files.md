@@ -19,6 +19,7 @@ cosmetics:
       glow: true #selects whether the item will have a glow effect.
       hide-attributes: true #select if the item will hide the attributes.
       modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
+      color: '#004F71' #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
     #only for backpacks:
@@ -140,18 +141,23 @@ action:
   balloon: #the menu id
     title: '&f쌃' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
     size: 6 #the size of the gui minimum 1 and maximum 6
-    type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN
+    type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN - FREE_COLORED(NEW)
     start-slot: 19 #the slot where the list of cosmetics will start.
     end-slot: 43 #the slot where the list of cosmetics will end.
     pages-slot: -1 #the slot in which the pages item will be displayed set to -1 if you want to remove it from the gui.
     back-button-slot: 46 #slot where the back button will be displayed set to -1 if you want to remove it from the gui.
     next-button-slot: 52 #slot where the next button will be displayed set to -1 if you want to remove it from the gui.
     unavailable-slots: '0,1' #slots you want to skip within the start-slot and end-slot path
-    #in the colored and token menu there will be these two extra paths they are self explanatory.
+    #in the colored, free_colored and token menu there will be these two extra paths they are self explanatory.
     #
     preview-slot: 10
     result-slot: 16
     #
+    #in the free color menu an extra path was added that compares the items you enter and
+    #if it contains the lore and it is the same material it will let you paint it otherwise it will not.
+    contains-item: 'test-item'
+    #
+
 
     1: #id that can be called in any way only serves to add a new item with its respective action.
       slot: 1 
