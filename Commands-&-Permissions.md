@@ -12,6 +12,8 @@
 
 `/cosmetics unequip <id>` (does not require permissions) - unequip the player with the cosmetic without using the gui.
 
+`/cosmetics unequip all` (magicosmetics.equip) - removes all cosmetics from the player.
+
 ### Menus
 `/cosmetics open <menu-id>` (magicosmetics.menus) - Open a custom cosmetics gui.\
 It only requires the permission to preview the command in the auto complete
