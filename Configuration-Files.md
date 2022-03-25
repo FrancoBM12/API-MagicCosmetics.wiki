@@ -153,6 +153,12 @@ action:
     preview-slot: 10
     result-slot: 16
     #
+
+    #a new path added to the token menu.
+    #this option allows dragging in the token menu.
+    drag: true
+    #
+
     #in the free color menu an extra path was added that compares the items you enter and
     #if it contains the lore and it is the same material it will let you paint it otherwise it will not.
     contains-item: 'test-item'
