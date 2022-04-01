@@ -22,6 +22,8 @@ cosmetics:
       color: '#004F71' #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
+    #only for hats:
+    overlaps: true #This allows the cosmetic hat to show even if you are wearing a helmet.
     #only for backpacks:
     space: 1 #if the player's yaw exceeds this number the backpack disappears and if not it will not be visible again (only affects the client and not others) If you don't want the backpack to disappear when its yaw changes, delete this path or leave it at 0.
     #only for balloons:
