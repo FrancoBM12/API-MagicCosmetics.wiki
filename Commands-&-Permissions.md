@@ -6,6 +6,8 @@
 
 `/cosmetics addAll <player>` (magicosmetics.cosmetics) - adds all server cosmetics to the player. (NEW!!)
 
+`/cosmetics npc <npc-id> <cosmetic-id> <color In Hex>` (magicosmetics.cosmetics) - Adds a cosmetic to an NPC of Citizens. (NEW!!)
+
 `/cosmetics remove <player> <id>` (magicosmetics.cosmetics) - removes a cosmetic from the player.
 
 `/cosmetics hide` (magicosmetics.hide) - to hide self backpack (other player still can see!).
@@ -48,6 +50,8 @@ permission for all commands: **`magicosmetics.zones`**
 `/cosmetics reload` - Reload plugin settings.
 
 `/cosmetics add <player> <id>` - adds a cosmetic to the player.
+
+`/cosmetics equip <player> <id> <color In Hex>` - equips the player with a cosmetic if it is unlocked. (NEW!!)
 
 `/cosmetics addAll <player>` - adds all server cosmetics to the player. (NEW!!)
 
