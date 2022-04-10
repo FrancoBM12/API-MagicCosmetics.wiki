@@ -12,6 +12,8 @@
 
 `/cosmetics hide` (magicosmetics.hide) - to hide self backpack (other player still can see!).
 
+`/cosmetics use <id> <optional: hexColor>` (does not require permissions) - equips a cosmetic to the player if it is unlocked.
+
 `/cosmetics unequip <id>` (does not require permissions) - unequip the player with the cosmetic without using the gui.
 
 `/cosmetics unequip all` (magicosmetics.equip) - removes all cosmetics from the player.
