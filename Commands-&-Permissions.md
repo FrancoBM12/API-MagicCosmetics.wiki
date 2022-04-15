@@ -1,5 +1,7 @@
 ## player commands
 ### Basic
+`/cosmetics` (magicosmetics.cosmetics.use) - Reload plugin settings.
+
 `/cosmetics reload` (magicosmetics.reload) - Reload plugin settings.
 
 `/cosmetics add <player> <id>` (magicosmetics.cosmetics) - adds a cosmetic to the player.
