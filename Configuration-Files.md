@@ -1,10 +1,30 @@
 ### Colors in text
 both traditional color `&1` and hex color `#3341FF` works
+# Config
+```yaml
+license: '' #here is your license.
+balloons-rotation: 25 #This number will depend on how fast or slow you want the balloon to spin. if you lower this number, it will go slower. if you raise it, it will go faster.
+npc-rotation: 3 #this number works in ticks, and decides how many ticks the npc will rotate.
+equip-message: true #this disables/enables the messages when a player equips a cosmetic.
+save-on-quit: true #if this is activated the player's data will be saved when leaving the server, and if it is deactivated the player's data will be saved every time he/she interacts with cosmetics (equip, unequip).
+bossbar-color: YELLOW #here you can change the bossbar color in case you are already using the yellow one. Colors -> RED, BLUE, GREEN, YELLOW, PURPLE, PINK, LIGHT_BLUE, WHITE
+bungeecord: false #If you have a proxy, activate this option.
+permissions: false #activates permissions on cosmetics.
+MySQL:
+  enabled: false
+  host: "127.0.0.1"
+  port: 3306
+  user: "root"
+  password: "password"
+  table: "player_cosmetics"
+  database: "magicosmetics"
+```
 # Cosmetics
 **Cosmetics types**: `HAT`, `BAG`, `WALKING_STICK`, `BALLOON`
 ```yaml
 cosmetics:
   test_balloon: #this will be the id of the cosmetic
+    permission: 'cosmetics.test_balloon' #to use the permission, you must have the permissions option enabled in the config.
     item:
       display: '&btest balloon' #name that the cosmetic item will have
       material: LEATHER_HORSE_ARMOR #cosmetic material if you use ItemsAdder you can delete this path
@@ -22,9 +42,9 @@ cosmetics:
       color: '#004F71' #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
-    #only for hats:
+    #only for hats and canes.
     overlaps: true #This allows the cosmetic hat to show even if you are wearing a helmet.
-    #only for backpacks:
+    #only for backpacks.
     distance: 100 #distance to where the players can see the cosmetic.
     space: 1 #if the player's yaw exceeds this number the backpack disappears and if not it will not be visible again (only affects the client and not others) If you don't want the backpack to disappear when its yaw changes, delete this path or leave it at 0.
     #only for balloons:
@@ -143,6 +163,7 @@ action:
 ```yaml
   #this example only works with menus: hat, bag, wstick & balloon
   balloon: #the menu id
+    permission: 'menu.balloon' #this permission will decide whether the menu can be opened or not.
     title: '&f쌃' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
     size: 6 #the size of the gui minimum 1 and maximum 6
     type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN - FREE_COLORED(NEW)
