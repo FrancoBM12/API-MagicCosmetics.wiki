@@ -1,5 +1,8 @@
-the types of cosmetics can be found [here](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions#cosmetics)
+## How do I implement it in my plugin?
+[here](https://github.com/FrancoBM12/API-MagicCosmetics) is how to implement it in your project using gradle or maven.<br>
+
 ## Methods
+the types of cosmetics can be found [here](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions#cosmetics)
 ```java
 MagicAPI.hasCosmetic(Player player, String cosmeticId) //returns true or false depending on whether the player has the cosmetic unlocked!
 MagicAPI.hasEquipCosmetic(Player player, CosmeticType cosmeticType) //returns true or false depending on whether the player has the type of cosmetic equipped!
