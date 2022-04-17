@@ -5,6 +5,7 @@ both traditional color `&1` and hex color `#3341FF` works
 license: '' #here is your license.
 balloons-rotation: 25 #This number will depend on how fast or slow you want the balloon to spin. if you lower this number, it will go slower. if you raise it, it will go faster.
 npc-rotation: 3 #this number works in ticks, and decides how many ticks the npc will rotate.
+leave-wardrobe-gamemode: SURVIVAL #this causes the game mode to change to this one when you exit the wardrobe. if you wish to return to your previous gamemode, simply delete this path.
 equip-message: true #this disables/enables the messages when a player equips a cosmetic.
 save-on-quit: true #if this is activated the player's data will be saved when leaving the server, and if it is deactivated the player's data will be saved every time he/she interacts with cosmetics (equip, unequip).
 bossbar-color: YELLOW #here you can change the bossbar color in case you are already using the yellow one. Colors -> RED, BLUE, GREEN, YELLOW, PURPLE, PINK, LIGHT_BLUE, WHITE
