@@ -1,6 +1,8 @@
 ## player commands
 ### Basic
-`/cosmetics` (magicosmetics.cosmetics.use) - open the cosmetics menu..
+`/cosmetics` (magicosmetics.cosmetics.use) - open the cosmetics menu.
+
+`/cosmetics tint <color In Hex>` (magicosmetics.tint) - the hand item is painted without opening the free coloring menu.
 
 `/cosmetics reload` (magicosmetics.reload) - reload plugin settings.
 
