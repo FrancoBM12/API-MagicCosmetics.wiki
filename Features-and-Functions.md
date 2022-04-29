@@ -1,9 +1,10 @@
 # Cosmetics
-there are currently 4 types of cosmetics
+there are currently 5 types of cosmetics
 * `HAT`
 * `WALKING_STICK`
 * `BAG`
 * `BALLOON`
+* `SPRAY`
 # Tokens
 the token system is great!<br>
 To get a cosmetic you must redeem the token you have and depending on which token it is, it will give you a different cosmetic.<br><br>
