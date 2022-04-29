@@ -11,6 +11,8 @@ save-on-quit: true #if this is activated the player's data will be saved when le
 bossbar-color: YELLOW #here you can change the bossbar color in case you are already using the yellow one. Colors -> RED, BLUE, GREEN, YELLOW, PURPLE, PINK, LIGHT_BLUE, WHITE
 bungeecord: false #If you have a proxy, activate this option.
 permissions: false #activates permissions on cosmetics.
+spray-key: SHIFT_F # in 1.8.0 - 'SHIFT_F', 'SHIFT_Q'(you must have an item in hand for it to work.), 'SHIFT_LC' or 'SHIFT_RC'
+spray-stay-time: 60 # in 1.8.0 - spray duration in ticks.
 MySQL:
   enabled: false
   host: "127.0.0.1"
@@ -21,13 +23,14 @@ MySQL:
   database: "magicosmetics"
 ```
 # Cosmetics
-**Cosmetics types**: `HAT`, `BAG`, `WALKING_STICK`, `BALLOON`
+**Cosmetics types**: `HAT`, `BAG`, `WALKING_STICK`, `BALLOON`, `SPRAY`
 ```yaml
 cosmetics:
   test_balloon: #this will be the id of the cosmetic
     permission: 'cosmetics.test_balloon' #to use the permission, you must have the permissions option enabled in the config.
     item:
       display: '&btest balloon' #name that the cosmetic item will have
+      texture: 'here' #in case your item is a head, you can choose the texture of the head with this path!
       material: LEATHER_HORSE_ARMOR #cosmetic material if you use ItemsAdder you can delete this path
       #if you use the ItemsAdder or Oraxen plugin you can just put the name of your item here and it will suffice
       item-adder: balloon #optional
@@ -55,10 +58,14 @@ cosmetics:
         - 'partid1'
         - 'partid2'
     space: 1 #here you can increase/decrease the height of the balloon
+    big-head: true #This option changes the position of the balloon item from the head to the right hand.
     distance: 100 #distance to where the players can see the cosmetic.
     rotation:
       enabled: false #select whether this globe will be able to rotate.
       type: RIGHT #RIGHT, UP, ALL(it's a crazy rotation.)
+    #only for sprays:
+    url: 'https://localhost/img_url.png' #here there are 2 options, you put a url of an image or you type the name of an image you have in plugins/MagicCosmetics/sprays/
+    item-image: true #This applies to sprays that are items and not images (they do not require the path url). If this option is activated, it will take the item displayed in the menu as an image.
 ```
 # Menus
 In the menus.yml file there are 3 sections, colors, items and menus each one we will see in this section.
@@ -167,7 +174,7 @@ action:
     permission: 'menu.balloon' #this permission will decide whether the menu can be opened or not.
     title: '&f쌃' #the title supports both its own custom fonts and those of ItemsAdder and of Oraxen (in this case you can use the placeholders you set)
     size: 6 #the size of the gui minimum 1 and maximum 6
-    type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, COLORED, TOKEN - FREE_COLORED(NEW)
+    type: BALLOON #the type of menu HAT, BAG, WALKING_STICK, FREE, BALLOON, SPRAY, COLORED, TOKEN - FREE_COLORED(NEW)
     start-slot: 19 #the slot where the list of cosmetics will start.
     end-slot: 43 #the slot where the list of cosmetics will end.
     pages-slot: -1 #the slot in which the pages item will be displayed set to -1 if you want to remove it from the gui.
