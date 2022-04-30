@@ -20,7 +20,10 @@ Sixth step: `establish the first and second position that form the zone.`<br>
 Seventh step: `activate the zone to make it work!`<br>
 
 ![](https://media.giphy.com/media/4rbDVuJjwNBSnrMaLQ/giphy.gif)<br>
-Eighth and last step: `save the zone and enjoy it!`<br>
+Eighth step: `set where you want the spray to be displayed.`<br>
+
+In process...<br>
+Ninth and last step: `save the zone and enjoy it!`<br>
 
 ![](https://media.giphy.com/media/b3GzWq0QfTnJMf4woW/giphy.gif)<br>
 ## If everything works fine it should look like this
