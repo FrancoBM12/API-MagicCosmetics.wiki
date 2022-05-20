@@ -13,6 +13,7 @@ bungeecord: false #If you have a proxy, activate this option.
 permissions: false #activates permissions on cosmetics.
 spray-key: SHIFT_F # in 1.8.0 - 'SHIFT_F', 'SHIFT_Q'(you must have an item in hand for it to work.), 'SHIFT_LC' or 'SHIFT_RC'
 spray-stay-time: 60 # in 1.8.0 - spray duration in ticks.
+spray-cooldown: 5 #1.8.5 - in seconds
 MySQL:
   enabled: false
   host: "127.0.0.1"
@@ -43,9 +44,10 @@ cosmetics:
       glow: true #selects whether the item will have a glow effect.
       hide-attributes: true #select if the item will hide the attributes.
       modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
-      color: '#004F71' #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
+      color: '#004F71' #Set the default color of the cosmetic (in case you want one).
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
+    hide-menu: false #It will make the cosmetic visible or not in the menu.
     #only for hats and canes.
     overlaps: true #This allows the cosmetic hat to show even if you are wearing a helmet.
     #only for backpacks.
