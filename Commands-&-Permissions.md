@@ -57,11 +57,15 @@ permission for all commands: **`magicosmetics.zones`**
 
 `/cosmetics add <player> <id>` - adds a cosmetic to the player.
 
-`/cosmetics equip <player> <id> <color In Hex>` - equips the player with a cosmetic if it is unlocked. (NEW!!)
+`/cosmetics equip <player> <id> <color In Hex> <force(true/false)>` - equips the player with a cosmetic if it is unlocked depending of force option. (NEW!!)
 
 `/cosmetics addAll <player>` - adds all server cosmetics to the player. (NEW!!)
 
 `/cosmetics remove <player> <id>` - removes a cosmetic from the player.
+
+`/cosmetics unequip <player> <id>` - unequip the player with the cosmetic without using the gui.
+
+`/cosmetics unequip <player> all` - removes all cosmetics from the player.
 
 ### Menus
 `/cosmetics open <menu-id> <player>` - opens a menu for the player.
