@@ -2,7 +2,7 @@
 
 ~~`%magicosmetics_using_<id>%`~~ -> `%magicosmetics_equipped_<id>%` - returns true or false depending on whether the player is using the cosmetic with the assigned id.<br>
 ~~`%magicosmetics_using_<CosmeticType>%`~~ -> `%magicosmetics_equipped_<CosmeticType>` - returns true or false depending on whether the player is wearing the assigned cosmetic type. (you can see the kind of cosmetics [here](https://github.com/FrancoBM12/MagicCosmeticsWiki/wiki/Features-and-Functions#cosmetics))<br>
-`%magicosmetics_equipped_<TYPE>_material/modeldata/hex/r/g/b%` - returns the material/modeldata/hex/r/g/b of the type of cosmetic you have equipped.
+`%magicosmetics_equipped_<TYPE>_id/material/modeldata/hex/r/g/b%` - returns the id/material/modeldata/hex/r/g/b of the type of cosmetic you have equipped.
 
 `%magicosmetics_player_available_<CosmeticType>/all%` - returns the amount of cosmetics of this type that the player has. you can set "all" to return the amount of all cosmetics the player has!<br>
 `%magicosmetics_available_<CosmeticType>/all%` - returns the amount of cosmetics of this type that the server has. you can set "all" to return the amount of all cosmetics the server has!
