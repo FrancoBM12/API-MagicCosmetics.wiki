@@ -256,4 +256,5 @@ tokens:
       hide-attributes: true
       modeldata: 6124
     cosmetic: hat1 #the cosmetic you will get for redeeming this token.
+    exchangeable: true #in 1.8.9 - If this is active the cosmetic to token exchange will work.
 ```
