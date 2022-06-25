@@ -59,9 +59,15 @@ cosmetics:
       colorable-parts: #this is optional if you want all parts of the model to be painted remove this path
         - 'partid1'
         - 'partid2'
+    ia: #The model id of the ItemsAdder plugin. Attention: This will only be seen while you have the balloon equipped, that is, it will not replace the item nor will it be seen in the gui!
+      model: custom-model
+      colorable-parts: #It is not yet ready for ItemsAdder entities - this is optional if you want all parts of the model to be painted remove this path
+        - 'partid1'
+        - 'partid2'
     space: 1 #here you can increase/decrease the height of the balloon
     big-head: true #This option changes the position of the balloon item from the head to the right hand.
     distance: 100 #distance to where the players can see the cosmetic.
+    invisible-leash: true #If this option is active the balloon string will not be visible.
     rotation:
       enabled: false #select whether this globe will be able to rotate.
       type: RIGHT #RIGHT, UP, ALL(it's a crazy rotation.)
