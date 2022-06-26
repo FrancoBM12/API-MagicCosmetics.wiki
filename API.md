@@ -12,7 +12,9 @@ MagicAPI.EquipCosmetic(Entity entity, String cosmeticId, String color/*In Hex, s
 MagicAPI.UnEquipCosmetic(Player player, CosmeticType cosmeticType) //unequips the type of cosmetic given to the player!
 MagicAPI.UnEquipCosmetic(Entity entity, CosmeticType cosmeticType) //unequips the type of cosmetic given to the entity!
 MagicAPI.getCosmeticItem(String id) //returns the cosmetic item.
+MagicAPI.getCosmeticId(String playerName, String type) //returns the cosmetic id.
 MagicAPI.getEquipped(String playerName, String type) //returns the item of the specified equipped cosmetic.
+MagicAPI.getEquipped(OfflinePlayer offlinePlayer, CosmeticType cosmeticType) //returns the item of the specified equipped cosmetic.
 MagicAPI.tintItem(ItemStack item, String colorHex) //returns true if the item was dyed and false if it could not be dyed.
 MagicAPI.spray(Player player) //returns true if the block the player is looking at can be drawn or false if it is not.
 ```
