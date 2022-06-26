@@ -25,4 +25,5 @@ CosmeticEquipEvent //Called when player equip a cosmetic
 CosmeticUnequipEvent //Called when player unequip a cosmetic
 ZoneEnterEvent //Called when a player enters the zone (wardrobe system)
 ZoneExitEvent //Called when a player leaves the zone (wardrobe system)
+SprayDrawingEvent //Called when a player is drawing a spray.
 ```
