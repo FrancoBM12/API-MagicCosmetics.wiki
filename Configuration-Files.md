@@ -14,6 +14,7 @@ permissions: false #activates permissions on cosmetics.
 spray-key: SHIFT_F # in 1.8.0 - 'SHIFT_F', 'SHIFT_Q'(you must have an item in hand for it to work.), 'SHIFT_LC' or 'SHIFT_RC'
 spray-stay-time: 60 # in 1.8.0 - spray duration in ticks.
 spray-cooldown: 5 #1.8.5 - in seconds
+order-cosmetics: 0 #0 - order as the file is, #1 - alphabetical by id, #2 - random
 MySQL:
   enabled: false
   host: "127.0.0.1"
@@ -61,11 +62,17 @@ cosmetics:
       colorable-parts: #this is optional if you want all parts of the model to be painted remove this path
         - 'partid1'
         - 'partid2'
+      animations: #this path is optional, if you do not set anything it will default to "walk" and "idle". 
+        walk: animation-walk
+        idle: animation-idle
     ia: #The model id of the ItemsAdder plugin. Attention: This will only be seen while you have the balloon equipped, that is, it will not replace the item nor will it be seen in the gui!
       model: custom-model
       colorable-parts: #It is not yet ready for ItemsAdder entities - this is optional if you want all parts of the model to be painted remove this path
         - 'partid1'
         - 'partid2'
+      animations: #this path is optional, if you do not set anything it will default to "walk" and "idle". 
+        walk: animation-walk
+        idle: animation-idle
     space: 1 #here you can increase/decrease the height of the balloon
     big-head: true #This option changes the position of the balloon item from the head to the right hand.
     distance: 100 #distance to where the players can see the cosmetic.
