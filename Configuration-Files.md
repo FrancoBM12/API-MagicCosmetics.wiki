@@ -45,7 +45,7 @@ cosmetics:
       glow: true #selects whether the item will have a glow effect.
       hide-attributes: true #select if the item will hide the attributes.
       modeldata: 10030 #here goes the model data of the item if the item is from the ItemsAdder or Oraxen plugin it will skip this.
-      for-me: 10031 #Only BackPack - If this path is set, this item or modeldata will be displayed for the player who is using it, while the others will see the one that is already set. Remember, this path can use either numero(modeldata) or id(itemsadder)
+      for-me: 10031 #Only BackPack - If this path is set, this item or modeldata will be displayed for the player who is using it, while the others will see the one that is already set. Remember, this path can use either number(modeldata) or id(itemsadder)
       color: '#004F71' #Set the default color of the cosmetic (in case you want one).
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
