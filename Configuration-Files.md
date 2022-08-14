@@ -50,6 +50,7 @@ cosmetics:
     colored: false #select if the cosmetic will be colorable
     type: BALLOON #select the type of cosmetic
     hide-menu: false #It will make the cosmetic visible or not in the menu.
+    use-emote: false #This is used to specify if you want a cosmetic to be shown when using an ItemsAdder emote. By default it is disabled.
     #only for hats and canes.
     overlaps: true #This allows the cosmetic hat to show even if you are wearing a helmet.
     #only for backpacks.
