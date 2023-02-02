@@ -1,7 +1,7 @@
 ### How can I use MagicCosmetics with TrMenu?
 It's simple, download the MagicCosmetics compatible plugin, add it to your plugins folder, start the server and you're ready to use it as you like!
 ### How can I download the version of TrMenu Compatible with MagicCosmetics?
-[Download here](https://github.com/FrancoBM12/TrMenu/releases/download/3.1.9/TrMenu-3.1.9.jar)
+[Download here](https://github.com/FrancoBM12/TrMenu/releases/)
 ### 🌟 MagicAPI with JS:
 Examples
 ```yml
